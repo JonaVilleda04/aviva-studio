@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Aviva Studio: estrategia, marketing y formación con propósito. Consultoría, branding, contenido para redes y publicidad pagada en Santa Rosa de Copán, Honduras.">
+  <title>Aviva Studio | Estrategia que te hace crecer</title>
+  <link rel="icon" href="img/logo.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Chewy&family=Raleway:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+  <header class="encabezado">
+    <div class="contenedor encabezado__contenido">
+      <a href="#inicio" class="logo">
+        <img src="img/logo.png" alt="Mascota de Aviva Studio" width="40" height="46">
+        <span class="logo__texto">
+          <span class="logo__nombre">Aviva</span>
+          <span class="logo__studio">Studio</span>
+        </span>
+      </a>
+
+      <button class="menu-boton" id="menuBoton" aria-label="Abrir menú" aria-expanded="false" aria-controls="menuNav">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="nav" id="menuNav" aria-label="Navegación principal">
+        <ul class="nav__lista">
+          <li><a href="#inicio" class="nav__enlace">Inicio</a></li>
+          <li><a href="#servicios" class="nav__enlace">Servicios</a></li>
+          <li><a href="#marcas" class="nav__enlace">Marcas</a></li>
+          <li><a href="#nosotros" class="nav__enlace">Nosotros</a></li>
+          <li><a href="#contacto" class="nav__enlace">Contacto</a></li>
+        </ul>
+        <button class="tema-boton" id="temaBoton" aria-label="Cambiar a modo oscuro">🌙</button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="hero" id="inicio">
+      <div class="contenedor hero__contenido">
+        <div class="hero__texto">
+          <p class="etiqueta">Estrategia que te hace crecer</p>
+          <h1>Convertimos la claridad en estrategia y la estrategia en crecimiento</h1>
+          <p>Acompañamos a empresas, emprendimientos y marcas a entender dónde están, definir hacia dónde quieren llegar y construir el camino para lograrlo, con marketing, liderazgo, estrategia y comunicación.</p>
+          <div class="hero__botones">
+            <button type="button" class="boton boton--principal" data-abrir-cotizador>Quiero una cotización</button>
+            <a href="#servicios" class="boton boton--secundario">Ver servicios</a>
+          </div>
+        </div>
+        <img class="hero__imagen" src="img/mascota.png" alt="Mascota de Aviva Studio saludando" width="522" height="600">
+      </div>
+    </section>
+
+    <section class="seccion" id="servicios">
+      <div class="contenedor">
+        <h2 class="seccion__titulo">Nuestros servicios</h2>
+        <p class="seccion__subtitulo">Estrategia, marketing y formación con propósito. Toca una categoría para ver sus servicios.</p>
+
+        <div class="categorias">
+          <article class="flip flip--marketing" tabindex="0" role="button" aria-pressed="false" aria-label="Marketing digital: ver servicios">
+            <div class="flip__interior">
+              <div class="flip__cara flip__frente">
+                <span class="flip__icono"><img src="img/mascota-iman.png" alt="" width="297" height="360" loading="lazy"></span>
+                <h3>Marketing digital</h3>
+                <p>Contenido y publicidad que hacen visible tu marca.</p>
+                <span class="flip__conteo">5 servicios</span>
+                <span class="flip__pista">Toca para ver ↻</span>
+              </div>
+              <div class="flip__cara flip__reverso">
+                <h3>Marketing digital</h3>
+                <ul class="flip__lista">
+                  <li>Calendarios de contenido</li>
+                  <li>Edición de videos</li>
+                  <li>Cobertura de contenido para eventos</li>
+                  <li>Campañas publicitarias</li>
+                  <li>Pautas publicitarias</li>
+                </ul>
+                <span class="flip__pista">Toca para volver ↺</span>
+              </div>
+            </div>
+          </article>
+          <article class="flip flip--branding" tabindex="0" role="button" aria-pressed="false" aria-label="Branding y diseño: ver servicios">
+            <div class="flip__interior">
+              <div class="flip__cara flip__frente">
+                <span class="flip__icono"><img src="img/mascota-rompecabezas.png" alt="" width="360" height="320" loading="lazy"></span>
+                <h3>Branding y diseño</h3>
+                <p>Una identidad visual clara y coherente.</p>
+                <span class="flip__conteo">3 servicios</span>
+                <span class="flip__pista">Toca para ver ↻</span>
+              </div>
+              <div class="flip__cara flip__reverso">
+                <h3>Branding y diseño</h3>
+                <ul class="flip__lista">
+                  <li>Diseño de logo</li>
+                  <li>Conceptualización de marca</li>
+                  <li>Diseño de material POP</li>
+                </ul>
+                <span class="flip__pista">Toca para volver ↺</span>
+              </div>
+            </div>
+          </article>
+          <article class="flip flip--estrategia" tabindex="0" role="button" aria-pressed="false" aria-label="Estrategia e investigación: ver servicios">
+            <div class="flip__interior">
+              <div class="flip__cara flip__frente">
+                <span class="flip__icono"><img src="img/mascota-foco.png" alt="" width="336" height="360" loading="lazy"></span>
+                <h3>Estrategia e investigación</h3>
+                <p>Decisiones con información y un rumbo definido.</p>
+                <span class="flip__conteo">6 servicios</span>
+                <span class="flip__pista">Toca para ver ↻</span>
+              </div>
+              <div class="flip__cara flip__reverso">
+                <h3>Estrategia e investigación</h3>
+                <ul class="flip__lista">
+                  <li>Consultoría de marketing</li>
+                  <li>Plan de marketing</li>
+                  <li>Plan estratégico</li>
+                  <li>Investigación de mercado</li>
+                  <li>Análisis de la competencia</li>
+                  <li>Investigación de satisfacción</li>
+                </ul>
+                <span class="flip__pista">Toca para volver ↺</span>
+              </div>
+            </div>
+          </article>
+          <article class="flip flip--empresarial" tabindex="0" role="button" aria-pressed="false" aria-label="Desarrollo empresarial: ver servicios">
+            <div class="flip__interior">
+              <div class="flip__cara flip__frente">
+                <span class="flip__icono"><img src="img/mascota-anillos.png" alt="" width="315" height="360" loading="lazy"></span>
+                <h3>Desarrollo empresarial</h3>
+                <p>Bases sólidas y equipos preparados para crecer.</p>
+                <span class="flip__conteo">3 servicios</span>
+                <span class="flip__pista">Toca para ver ↻</span>
+              </div>
+              <div class="flip__cara flip__reverso">
+                <h3>Desarrollo empresarial</h3>
+                <ul class="flip__lista">
+                  <li>Creación de fundamentos administrativos</li>
+                  <li>Protocolos de atención al cliente</li>
+                  <li>Capacitación</li>
+                </ul>
+                <span class="flip__pista">Toca para volver ↺</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="seccion seccion--alterna" id="marcas">
+      <div class="contenedor">
+        <h2 class="seccion__titulo">Marcas con las que hemos trabajado</h2>
+        <p class="seccion__subtitulo">Negocios que han confiado en Aviva Studio para crecer.</p>
+
+        <div class="carrusel">
+          <div class="carrusel__ventana">
+            <ul class="carrusel__pista">
+              <li class="marca">
+                <img src="img/marcas/dreamers.jpg" alt="Logo de Dreamers Eventos" width="400" height="400" loading="lazy">
+              </li>
+              <li class="marca">
+                <img src="img/marcas/wings.jpg" alt="Logo de The Wings Spot" width="400" height="400" loading="lazy">
+              </li>
+              <li class="marca">
+                <img src="img/marcas/dgrei.png" alt="Logo de D Grei Coffee" width="400" height="400" loading="lazy">
+              </li>
+              <li class="marca">
+                <img src="img/marcas/funerales.jpg" alt="Logo de Funerales Los Ángeles" width="400" height="400" loading="lazy">
+              </li>
+              <li class="marca">
+                <img src="img/marcas/nancy.jpg" alt="Logo de Nancy Salon" width="400" height="400" loading="lazy">
+              </li>
+              <li class="marca">
+                <img src="img/marcas/delapina.jpg" alt="Logo de De la Piña Joyería Artesanal" width="400" height="400" loading="lazy">
+              </li>
+              <li class="marca">
+                <img src="img/marcas/abys.jpg" alt="Logo de Abys Boutique" width="400" height="400" loading="lazy">
+              </li>
+              <li class="marca">
+                <img src="img/marcas/glamour.jpg" alt="Logo de Glamour Boutique" width="400" height="400" loading="lazy">
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="seccion" id="nosotros">
+      <div class="contenedor">
+        <div class="nosotros">
+          <img class="nosotros__imagen" src="img/juntas-aviva.jpg" alt="Christell Guevara y Sandra Santos, fundadoras de Aviva Studio" width="1147" height="1200" loading="lazy">
+          <div class="nosotros__texto">
+            <h2 class="seccion__titulo">¿Quiénes somos?</h2>
+            <p>En Aviva Studio creemos que tu empresa no necesita seguir avanzando sin rumbo. Necesita claridad, estrategia y un camino para crecer, y estamos listas para ayudarte a encontrarlo y convertirlo en acción.</p>
+            <div class="nosotros__bloque">
+              <h3>Misión</h3>
+              <p>Impulsar el crecimiento de empresas y marcas a través de estrategia, marketing y formación con propósito.</p>
+            </div>
+            <div class="nosotros__bloque">
+              <h3>Visión</h3>
+              <p>Formar líderes y construir marcas que crezcan con propósito y generen impacto.</p>
+            </div>
+
+            <div class="escogernos">
+              <h3 class="escogernos__titulo">¿Por qué escogernos?</h3>
+              <div class="escogernos__lista">
+                <article class="motivo">
+                  <h4>Estrategia antes que improvisación</h4>
+                  <p>Cada acción parte de un análisis y un objetivo claro.</p>
+                </article>
+                <article class="motivo">
+                  <h4>Visión integral</h4>
+                  <p>Unimos marketing, estrategia, liderazgo y comunicación.</p>
+                </article>
+                <article class="motivo">
+                  <h4>Soluciones personalizadas</h4>
+                  <p>Nada de fórmulas genéricas: trabajamos según tu negocio.</p>
+                </article>
+                <article class="motivo">
+                  <h4>Acompañamiento</h4>
+                  <p>Te guiamos en cada paso, desde el diagnóstico hasta los resultados.</p>
+                </article>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <h3 class="subtitulo">Nuestros valores</h3>
+        <div class="valores">
+          <article class="valor">
+            <h4>Propósito</h4>
+            <p>Un negocio es mucho más que una fuente de ingresos. Buscamos que cada marca identifique la razón detrás de lo que hace y el valor que quiere generar.</p>
+          </article>
+          <article class="valor">
+            <h4>Excelencia</h4>
+            <p>Trabajamos con preparación, profesionalismo, atención al detalle y una búsqueda constante de mejora.</p>
+          </article>
+          <article class="valor">
+            <h4>Innovación</h4>
+            <p>Buscamos nuevas formas de resolver problemas, generar oportunidades y adaptarnos a un mercado que cambia.</p>
+          </article>
+        </div>
+
+        <h3 class="subtitulo">Nuestro equipo</h3>
+        <div class="equipo">
+          <article class="persona">
+            <img class="persona__foto" src="img/christell.jpg" alt="Foto de Christell Guevara" width="500" height="500" loading="lazy">
+            <div>
+              <h4>Christell Guevara</h4>
+              <p class="persona__cargo">Licenciada en Mercadotecnia</p>
+              <p>Apasionada por formar líderes y desarrollar estrategias que ayuden a las marcas a comunicar su esencia, conectar con sus audiencias y crecer con propósito.</p>
+            </div>
+          </article>
+          <article class="persona">
+            <img class="persona__foto" src="img/sandra.jpg" alt="Foto de Sandra Santos" width="500" height="500" loading="lazy">
+            <div>
+              <h4>Sandra Santos</h4>
+              <p class="persona__cargo">Licenciada en Mercadotecnia</p>
+              <p>La mueve la creatividad y enlazarla con las estrategias para fortalecer y posicionar marcas. Cree en un mundo creativo y lleno de posibilidades de éxito.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="seccion seccion--alterna" id="contacto">
+      <div class="contenedor contacto">
+        <div class="contacto__info">
+          <h2 class="seccion__titulo">Contáctate con nosotras</h2>
+          <p>¿Listos para empezar? Nos encantaría trabajar juntos y llevar tu marca al siguiente nivel. ¿Nos cuentas cuándo empezamos?</p>
+          <ul class="contacto__datos">
+            <li>💬 <a href="https://wa.me/50497106294" target="_blank" rel="noopener">+504 9710-6294</a></li>
+            <li>💬 <a href="https://wa.me/50489644451" target="_blank" rel="noopener">+504 8964-4451</a></li>
+            <li>✉️ <a href="mailto:avivastudio6@gmail.com">avivastudio6@gmail.com</a></li>
+            <li>📍 Santa Rosa de Copán, Honduras</li>
+          </ul>
+        </div>
+
+        <div class="redes">
+          <h3 class="redes__titulo">Síguenos en redes</h3>
+          <p>Mira nuestro trabajo más reciente y escríbenos por mensaje directo.</p>
+          <ul class="redes__lista">
+            <li>
+              <a class="red red--instagram" href="https://www.instagram.com/avivastudio.6/" target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.5" cy="6.5" r="1.3" fill="currentColor"/></svg>
+                <span>Instagram</span>
+              </a>
+            </li>
+            <li>
+              <a class="red red--facebook" href="https://www.facebook.com/profile.php?id=61595950298780" target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 8h3V4h-3c-2.8 0-4.5 1.8-4.5 4.6V11H7v4h2.5v7h4v-7h3l.5-4h-3.5V9c0-.6.4-1 1-1z" fill="currentColor"/></svg>
+                <span>Facebook</span>
+              </a>
+            </li>
+            <li>
+              <a class="red red--tiktok" href="https://www.tiktok.com/@avivastudio6" target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.5 3c.4 2.3 1.9 3.8 4 4v3.6c-1.5 0-2.9-.4-4-1.2v6.3c0 3.4-2.6 5.8-5.8 5.8S5 19 5 15.7c0-3.3 2.8-5.900 6.2-5.6v3.7c-1.4-.4-2.6.5-2.6 1.9 0 1.2.9 2.1 2.1 2.1 1.3 0 2.2-.9 2.2-2.4V3h3.6z" fill="currentColor"/></svg>
+                <span>TikTok</span>
+              </a>
+            </li>
+            <li>
+              <a class="red red--whatsapp" href="https://wa.me/50489644451" target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.6-1.2A9 9 0 1 0 12 3z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M9 7.5c.3 0 .5 0 .7.5l.7 1.7c.1.3 0 .5-.1.7l-.5.6c.6 1.2 1.6 2.2 2.8 2.8l.6-.5c.2-.2.4-.2.7-.1l1.7.7c.4.2.5.4.5.7 0 1.1-1 2-2.1 1.9-3.6-.5-5.5-2.4-6.9-5.6C6.9 9 7.9 7.5 9 7.5z" fill="currentColor"/></svg>
+                <span>WhatsApp</span>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="pie">
+    <div class="contenedor pie__contenido">
+      <p>&copy; <span id="anio">2026</span> Aviva Studio. Todos los derechos reservados.</p>
+      <a href="#inicio">Volver arriba ↑</a>
+    </div>
+  </footer>
+
+  <div class="cotizador">
+    <div class="cotizador__panel" id="cotizadorPanel" role="dialog" aria-modal="false" aria-labelledby="cotizadorTitulo" hidden>
+      <div class="cotizador__cabecera">
+        <h2 id="cotizadorTitulo">Pide tu cotización</h2>
+        <button class="cotizador__cerrar" id="cotizadorCerrar" aria-label="Cerrar formulario">✕</button>
+      </div>
+      <form class="formulario" id="formulario" novalidate>
+        <div class="campo">
+          <label for="nombre">Nombre completo</label>
+          <input type="text" id="nombre" name="nombre" placeholder="Ej. María López">
+          <small class="error" id="error-nombre"></small>
+        </div>
+        <div class="campo">
+          <label for="correo">Correo electrónico</label>
+          <input type="email" id="correo" name="correo" placeholder="Ej. maria@correo.com">
+          <small class="error" id="error-correo"></small>
+        </div>
+        <div class="campo">
+          <label for="telefono">Teléfono</label>
+          <input type="tel" id="telefono" name="telefono" placeholder="Ej. 9999-9999">
+          <small class="error" id="error-telefono"></small>
+        </div>
+        <div class="campo">
+          <label for="servicio">Servicio de interés</label>
+          <select id="servicio" name="servicio">
+            <option value="">Selecciona un servicio</option>
+            <optgroup label="Marketing digital">
+              <option value="Calendarios de contenido">Calendarios de contenido</option>
+              <option value="Edición de videos">Edición de videos</option>
+              <option value="Cobertura de contenido para eventos">Cobertura de contenido para eventos</option>
+              <option value="Campañas publicitarias">Campañas publicitarias</option>
+              <option value="Pautas publicitarias">Pautas publicitarias</option>
+            </optgroup>
+            <optgroup label="Branding y diseño">
+              <option value="Diseño de logo">Diseño de logo</option>
+              <option value="Conceptualización de marca">Conceptualización de marca</option>
+              <option value="Diseño de material POP">Diseño de material POP</option>
+            </optgroup>
+            <optgroup label="Estrategia e investigación">
+              <option value="Consultoría de marketing">Consultoría de marketing</option>
+              <option value="Plan de marketing">Plan de marketing</option>
+              <option value="Plan estratégico">Plan estratégico</option>
+              <option value="Investigación de mercado">Investigación de mercado</option>
+              <option value="Análisis de la competencia">Análisis de la competencia</option>
+              <option value="Investigación de satisfacción">Investigación de satisfacción</option>
+            </optgroup>
+            <optgroup label="Desarrollo empresarial">
+              <option value="Creación de fundamentos administrativos">Creación de fundamentos administrativos</option>
+              <option value="Protocolos de atención al cliente">Protocolos de atención al cliente</option>
+              <option value="Capacitación">Capacitación</option>
+            </optgroup>
+          </select>
+          <small class="error" id="error-servicio"></small>
+        </div>
+        <div class="campo">
+          <label for="mensaje">Mensaje</label>
+          <textarea id="mensaje" name="mensaje" rows="4" placeholder="Cuéntanos sobre tu negocio"></textarea>
+          <small class="error" id="error-mensaje"></small>
+        </div>
+        <button type="submit" class="boton boton--principal">Enviar mensaje</button>
+        <p class="formulario__exito" id="mensajeExito" role="status"></p>
+      </form>
+    </div>
+
+    <button class="cotizador__boton" id="cotizadorBoton" aria-expanded="false" aria-controls="cotizadorPanel">
+      <img src="img/cerebrito.png" alt="" width="157" height="180">
+      <span class="cotizador__globo">Consulta aquí</span>
+      <span class="visualmente-oculto">Abrir formulario de cotización</span>
+    </button>
+  </div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
